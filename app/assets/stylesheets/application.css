@@ -1,0 +1,101 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Poppins';
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: solid 1px #924dbf;
+    border-radius: 2vh;
+    width: fit-content;
+    padding: 5vw;
+}
+
+.collumAllCenter {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.inputTexto {
+    padding-left: 0.2vw;
+    border-radius: 0.3em;
+    border-style: solid;
+    padding-block: 0.2em;
+}
+
+.containerHome {
+    width: 20vw;
+}
+
+.input,
+.input input,
+.botao-submit,
+.botao-principal {
+    width: 100%;
+}
+
+.conteudoHomePage {
+    gap: 0.5vw;
+}
+
+.registro {
+    font-size: 0.8em;
+}
+
+.inputComTitulo {
+    align-items: start;
+}
+
+#confirmarCadastro {
+    margin-top: 1vw;
+}
+
+.marginTop {
+    margin-top: 1vw;
+}
+
+.botaoNovoLink {
+    background: #7338a0;
+    text-decoration: none;
+    color: white;
+    padding: 0.5vw;
+    padding-inline: 1.5vw;
+    border-radius: 0.3em;
+    transition: all 0.3s ease;
+}
+
+.botaoNovoLink:hover {
+    background: #4f277c;
+}
+
+table {
+    margin-top: 1vw;
+}
+
+.colunaTabela {
+    padding-inline: 1vw;
+    background: #000000;
+    color: white;
+}
+
+.colunaLinhaTabela td {
+    border: solid 1px #b9b9b9;
+    padding: 0.3vw;
+}
